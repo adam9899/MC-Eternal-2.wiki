@@ -1,4 +1,4 @@
-Do _**you **__want to contribute to MCE2's ever expanding Quest Book?
+Do _**you **_ want to contribute to MCE2's ever expanding Quest Book?
 Got a mod you are particularly passionate about? 
 Great!! We would love to open up the possibility for community contributions.
 Making Quests can be extremely time consuming so if you have time on your hands we won't stop you!
