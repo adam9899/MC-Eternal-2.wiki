@@ -10,6 +10,7 @@ There are a couple of rules to quickly make yourself acquainted with!
 3. Make sure to provide enough detail in each quest, but no need to overdo it either.
 4. Please try your best to match the inflections in the other quests, ie the theme and mood.
 Such as using the same colour coding for tips and hints, items using yellow or purple in descriptions etc.
+5. Quest Rewards? You can leave them blank and I can populate their rewards, if you do want to add rewards though keep the balance in line with the other questlines. 50-80 coins for an "easy quest" 100 coins for a "moderate quest" and 150-300 for a "hard quest". The generic quest lootbox can be included every couple of quests in a questline. 
 
 Thank you so much for wanting to contribute! 
 Any user who gets a PR approved will be given a special cape for their dedication! Just DM me your minecraft username!
