@@ -3,6 +3,8 @@ Got a mod you are particularly passionate about?
 Great!! We would love to open up the possibility for community contributions.
 Making Quests can be extremely time consuming so if you have time on your hands we won't stop you!
 
+See a guide on submitting a completed chapter [HERE](https://docs.google.com/document/d/1Vxy_TnpNqXnLZRce26gGg1mM0oxv-9J-wNwXD4cY1Nc/edit?tab=t.0)
+
 **Note**: 
 There are a couple of rules to quickly make yourself acquainted with!
 1. Please ensure the general theme matches the rest of the quests, you can view other chapters for reference and guidance.
